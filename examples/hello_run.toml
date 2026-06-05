@@ -1,0 +1,8 @@
+name = "hello-world"
+command = ["python", "-c", "print('hello from research-run-manager')"]
+runs_dir = "../runs"
+cwd = "."
+tags = ["example", "smoke-test"]
+notes = "A minimal example that records stdout, stderr, timing, and metadata."
+artifacts = ["*.csv", "*.png", "*.txt"]
+
